@@ -1,0 +1,48 @@
+# Andy Writing Skill
+
+> ✍️ Andy Writing Skill：一个入口智能调度 AI 写作技能，Threads / X / 公众号 / 小红书 / 口播 / 商业文案自动路由，离线可用，支持 Claude Code、Codex
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/Andy-Writing-Skill
+- 在线地址：https://github.com/AIPMAndy/Andy-Writing-Skill
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-11-14
+
+## 这是什么
+
+Threads、X 长文、公众号、小红书、口播稿、商业文案……说出需求，自动匹配写作流水线。
+🚀 安装#-安装 · 🧭 智能路由#-智能路由 · 📚 现有技能库#-现有技能库 · ⚠️ 注意事项#️-注意事项 · English#-english
+
+## 内容目录
+
+- 亮点
+- 解决什么问题？
+- 功能边界（请先看）
+- 公众号商单专用 Skill（新增）
+- 公众号默认标准：卡兹克官方原版
+- 安装
+- 智能路由
+- 现有技能库
+- 技术栈
+- 品牌与商业化
+- 注意事项
+- English
+- Development
+- 作者
+
+## 关键事实
+
+- 名称：Andy Writing Skill
+- 类型：中文开源项目
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-11-14
+- 仓库：https://github.com/AIPMAndy/Andy-Writing-Skill
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://github.com/AIPMAndy/Andy-Writing-Skill/blob/main/llms.txt)
