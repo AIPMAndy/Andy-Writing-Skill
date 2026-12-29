@@ -53,7 +53,7 @@ Threads、X 长文、公众号、小红书、口播稿、商业文案……说�
 - 🔗 **来源透明**：16 个 Andy 自有 Skill + 5 个外部 Skill；卡兹克两项原版固定版本随包保存，其他能力保持来源链接
 - ✅ **自动化测试**：GitHub Actions 每次推送跑语法检查和单元测试
 
-> AI 酋长 Andy / AIPMAndy 开源项目。自然表达、原创观点、可验证事实。支持 Claude Code、Codex 等读取 `SKILL.md` 的 Agent，以及独立 Python CLI。
+> AI酋长Andy / AIPMAndy 开源项目。自然表达、原创观点、可验证事实。支持 Claude Code、Codex 等读取 `SKILL.md` 的 Agent，以及独立 Python CLI。
 
 ## 💡 解决什么问题？
 
@@ -251,7 +251,7 @@ API 生成是**可选的付费/有额度消耗能力**，与离线路由区分�
 
 覆盖附加场景：邮件、技术 README、SEO/GEO、商务提案和美式英语回复。
 
-作者：**AI 酋长 Andy**  · [GitHub](https://github.com/AIPMAndy) · [个人官网](https://metaver.vip/) · [服务](https://metaver.vip/services)
+作者：**AI酋长Andy**  · [GitHub](https://github.com/AIPMAndy) · [个人官网](https://metaver.vip/) · [服务](https://metaver.vip/services)
 
 ## ⚠️ 注意事项
 
@@ -281,7 +281,7 @@ Issues and PRs welcome once published. Contributions must include source/licensi
 
 <div align="center">
 
-**AI 酋长 Andy** · 星觉科技
+**AI酋长Andy** · 星觉科技
 
 流量 AI 联合创始人、星觉 AI 创始人
 
@@ -293,3 +293,7 @@ Issues and PRs welcome once published. Contributions must include source/licensi
 觉得有用，欢迎点个 ⭐ Star，也欢迎提 Issue / PR 一起改进。
 
 </div>
+
+---
+
+微信：`AIPMAndy` · 公司官网：[www.a6no1.cn](https://www.a6no1.cn/) · 个人官网：[metaver.vip](https://metaver.vip/)
